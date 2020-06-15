@@ -5,4 +5,4 @@
 3. Don't put space in a file/folder name
 4. Covid19 on desktop 
 5. Open idle, save to Covid19
-6. variable, if (:), .lower,    
+6. Learned: variable, if (:), .lower, loops 
