@@ -7,3 +7,5 @@
 3. Don't put space in a file/folder name
 
 4. Covid19 on desktop 
+
+5. Open idle 
