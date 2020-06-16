@@ -21,3 +21,5 @@ new file test.js
 
 same thing with real thing
 8. for loop 
+
+https://github.com/mdjhoel/summercovid/blob/master/dashboard/js/readtest.py 
