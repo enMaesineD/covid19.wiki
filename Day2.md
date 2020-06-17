@@ -3,7 +3,7 @@
 1. wiki & quiz 
 2. Hopkins Covid [data](https://github.com/CSSEGISandData/COVID-19/tree/master/csse_covid_19_data/csse_covid_19_daily_report)
 3. csv: comma separated values 
-4. JSOM: javascript object notation
+4. JSON: javascript object notation
 5. copy Q data into test.csv, save to covid19 
 6. New Python file: csv2json.py
 7. fileObj = open("test.csv", "r") *r, w, or a are the options
