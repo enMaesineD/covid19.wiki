@@ -7,8 +7,8 @@
     -line numbering 
    -code completion
 4. LOS TRES AMIGOS
-- HTML: (hypertext markup language) builder, structure of website
-- CSS: (cascading style sheets), artist, styling
-- Javascript: programming language of the web, interactivity
-5. New brackets: index.html, save to Covid19
-
+   - HTML: (hypertext markup language) builder, structure of website
+   - CSS: (cascading style sheets), artist, styling
+   - Javascript: programming language of the web, interactivity
+5. New brackets: index.html(default name for a home page), save to Covid19 (always use index.html as your home page)
+6. 
